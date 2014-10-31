@@ -1,1 +1,1 @@
-Welcome to the acts_as_list wiki!
+[Creating a new gem version](https://github.com/swanandp/acts_as_list/wiki/Creating-a-new-gem-version)
